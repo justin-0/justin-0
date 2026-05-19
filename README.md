@@ -17,6 +17,7 @@ A Software Developer from Thrissur, Kerala with 1 year of industry experience bu
 
 | Project | Description | Tech |
 |---------|-------------|------|
+| [StockAnalyzer](https://niftyanalyzer.up.railway.app) | Real-time NSE stock analysis with AI signals & live Upstox prices | Django, Python, JS |
 | [ZenBook](https://github.com/justin-0/zenbook-web) | Social media web app with AI moderation | Django, Flutter, ML |
 | [SafeNet](https://github.com/justin-0/safenet-web) | Smart home management with face recognition | Django, Flutter, AI |
 | [Traffic Sign Detection](https://github.com/justin-0/traffic-sign-web) | AI-powered road safety system | Django, Flutter, AI |
